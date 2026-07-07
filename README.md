@@ -1,5 +1,5 @@
  # Noorjahan228
- # Hi, I'm Noor Shah 👋
+ # Hi, I'm Noorjahan 👋
 
 ## About Me
 - 🎓 CS AI Student
